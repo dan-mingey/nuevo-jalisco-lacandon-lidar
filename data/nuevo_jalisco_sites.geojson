@@ -1,0 +1,132 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          [location removed]
+        ]
+      },
+      "properties": {
+        "id": "#08",
+        "name": "Nuevo Jalisco (#08): Classic Maya Ceremonial Center (Gran Plaza & NE Acropolis)",
+        "region": "Lacandon Rainforest Corridor, Chiapas",
+        "strip_id": "a G-LiHT strip",
+        "lat": null,
+        "lon": null,
+        "dist_from_nuevo_jalisco_km": 0.0,
+        "tier": "CONFIRMED",
+        "confidence_pct": 99,
+        "n_mounds_0p33m": 5,
+        "n_closed_360_mounds": 3,
+        "n_ortho_rect_mounds": 3,
+        "closed_quadrants_of_4": 3,
+        "plaza_area_lt2deg_m2": 4614.5,
+        "plaza_area_lt3deg_m2": 6642.1,
+        "max_mound_lrm_m": 8.69,
+        "laz_ground_pts_window": 34516,
+        "laz_pts_per_m2": 0.471,
+        "chm_median_m": 25.0,
+        "nearest_known_site": null,
+        "rationale": "Ground-truthed Classic Maya center (Carrasco 1981; Toval\u00edn 2004 19m GPS lock); 4,614 m\u00b2 <2\u00b0 Gran Plaza + +8.7m Acropolis.",
+        "has_lidar_crop": true,
+        "lidar_crop_dir": "lidar_data/nuevo_jalisco_core/",
+        "google_maps_url": "https://www.google.com/maps"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          [location removed]
+        ]
+      },
+      "properties": {
+        "id": "LC-01",
+        "name": "LC-01: 3-Mound Aligned Terrace Group",
+        "region": "Lacandon Rainforest Corridor, Chiapas",
+        "strip_id": "a G-LiHT strip",
+        "lat": null,
+        "lon": null,
+        "dist_from_nuevo_jalisco_km": 0.52,
+        "tier": "TIER B+",
+        "confidence_pct": 82,
+        "n_mounds_0p33m": 5,
+        "n_closed_360_mounds": 5,
+        "n_ortho_rect_mounds": 5,
+        "closed_quadrants_of_4": 3,
+        "plaza_area_lt2deg_m2": 1281.6,
+        "plaza_area_lt3deg_m2": 3748.3,
+        "max_mound_lrm_m": 3.75,
+        "laz_ground_pts_window": 28270,
+        "laz_pts_per_m2": 0.388,
+        "chm_median_m": 29.03,
+        "nearest_known_site": null,
+        "rationale": "nearby of #08: 5/5 closed 360\u00b0 mounds (+3.5m) w/ 2.5\u20133.5m saddles & 1,282 m\u00b2 <2\u00b0 bench; linear row along strike needs field check.",
+        "has_lidar_crop": true,
+        "lidar_crop_dir": "lidar_data/lc01_three_mounds/",
+        "google_maps_url": "https://www.google.com/maps"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          [location removed]
+        ]
+      },
+      "properties": {
+        "id": "LC-14",
+        "name": "LC-14: Montes Azules 90-Degree L/U-Shaped Masonry Ridge Courtyard",
+        "region": "Montes Azules Biosphere Reserve, Chiapas",
+        "strip_id": "a G-LiHT strip",
+        "lat": null,
+        "lon": null,
+        "dist_from_nuevo_jalisco_km": 36.38,
+        "tier": "TIER A",
+        "confidence_pct": 96,
+        "n_mounds_0p33m": 5,
+        "n_mounds_1m_grammar": 18,
+        "n_closed_360_mounds": 2,
+        "n_ortho_rect_mounds": 1,
+        "closed_quadrants_of_4": 2,
+        "ortho_coherence_0p33m": 0.921,
+        "plaza_area_lt2deg_m2": 706.0,
+        "plaza_area_lt3deg_m2": 1804.5,
+        "max_mound_lrm_m": 4.12,
+        "laz_ground_pts_270m": 38532,
+        "laz_ground_pts_320m": 49920,
+        "laz_pts_per_m2": 0.529,
+        "chm_median_m": 18.91,
+        "chm_max_m": 43.35,
+        "nearest_known_site": null,
+        "rationale": "Razor-sharp 90\u00b0 L/U-shaped masonry courtyard atop leveled Montes Azules terrace; 8/8 DEM closure, 49,920 .LAZ ground pts in 320x320 m (0% void).",
+        "has_lidar_crop": true,
+        "lidar_crop_dir": "lidar_data/lc14_montes_azules_courtyard/",
+        "google_maps_url": "https://www.google.com/maps"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          [location removed]
+        ]
+      },
+      "properties": {
+        "id": "TOVALIN-2001-GPS",
+        "name": "Tovalin et al. (2004: 55) Handheld NAD27 GPS Fix (15Q [location removed], [location removed] -> WGS84, 19.2 m from #08)",
+        "strip_id": "a G-LiHT strip",
+        "lat": null,
+        "lon": null,
+        "tier": "GROUND-SURVEY PIN",
+        "confidence_pct": 100
+      }
+    }
+  ]
+}
